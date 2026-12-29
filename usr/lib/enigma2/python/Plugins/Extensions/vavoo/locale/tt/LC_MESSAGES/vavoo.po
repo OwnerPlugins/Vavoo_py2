@@ -1,22 +1,14 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:05+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Tatar\n"
-"Language: tt\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:05+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Tatar\nLanguage: tt\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "(%(count)d channels)"
 msgstr "(%(count)d каналлары)"
 
 msgid "(%d channels)?"
-msgstr "(% d каналлары)?"
+msgstr "(%d каналлары)?"
 
 msgid "(%s files deleted)"
-msgstr "(% s файллары бетерелде)"
+msgstr "(%s файллары бетерелде)"
 
 msgid "- Auto token refresh every 9 minutes"
 msgstr "- Авто токен 9 минут саен яңартыла"
@@ -79,7 +71,7 @@ msgid "Active or Disactive lan Ipv6."
 msgstr "Ipv6 актив яки диактив."
 
 msgid "All countries (%d)"
-msgstr "Барлык илләр (% d)"
+msgstr "Барлык илләр (%d)"
 
 msgid "At an interval hours or fixed time"
 msgstr "Интервал сәгатьләрдә яки билгеләнгән вакытта"
@@ -103,7 +95,7 @@ msgid "Bouquet Position in List"
 msgstr "Букет исемлеге"
 
 msgid "Bouquet creation error: %s"
-msgstr "Букет ясау хата:% s"
+msgstr "Букет ясау хата:%s"
 
 msgid "Bouquets reorganized successfully!"
 msgstr "Букетлар уңышлы үзгәртелде!"
@@ -121,7 +113,7 @@ msgid "Changelog: {changelog}"
 msgstr "Чангелог: {changelog}"
 
 msgid "Channels: %d"
-msgstr "Каналлар:% d"
+msgstr "Каналлар:%d"
 
 msgid "Checking proxy..."
 msgstr "Прокси тикшерү ..."
@@ -157,10 +149,10 @@ msgid "Countries"
 msgstr "Илләр"
 
 msgid "Countries: %(generated)d/%(total)d"
-msgstr "Илләр: __PYPH_0 __ / __ PYPH_1__"
+msgstr "Илләр: %(generated)d / %(total)d"
 
 msgid "Country: %s"
-msgstr "Ил:% s"
+msgstr "Ил:%s"
 
 msgid "Credits:"
 msgstr "Кредитлар:"
@@ -178,7 +170,7 @@ msgid "Do you want to install it now?"
 msgstr "Хәзер урнаштырырга телисезме?"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Сез хәзер яңарту (% s) урнаштырырга телисезме?"
+msgstr "Сез хәзер яңарту (%s) урнаштырырга телисезме?"
 
 msgid "Eg: Arabic or other language."
 msgstr "Мәсәлән: гарәп яки башка тел."
@@ -193,7 +185,7 @@ msgid "Error starting channel"
 msgstr "Каналны башлауда хата"
 
 msgid "Error: %s"
-msgstr "Хата:% s"
+msgstr "Хата:%s"
 
 msgid "Exit"
 msgstr "Чык"
@@ -223,13 +215,13 @@ msgid "Generate .m3u files (Ok for Exec)"
 msgstr ".M3u файлларын ясагыз (Exec өчен Ok)"
 
 msgid "Generate .m3u files and save to device %s."
-msgstr ".M3u файлларын ясагыз һәм% s җайланмасына саклагыз."
+msgstr ".M3u файлларын ясагыз һәм%s җайланмасына саклагыз."
 
 msgid "Generate .m3u files and save to device %s?"
-msgstr ".M3u файлларын ясагыз һәм% s җайланмасына саклагыз?"
+msgstr ".M3u файлларын ясагыз һәм%s җайланмасына саклагыз?"
 
 msgid "Generate .m3u files for ALL %d countries?"
-msgstr "БАРЫ% d илләр өчен .m3u файллары ясагыз?"
+msgstr "БАРЫ%d илләр өчен .m3u файллары ясагыз?"
 
 msgid "Hide/Show"
 msgstr "Яшерү / күрсәтү"
@@ -244,7 +236,7 @@ msgid "Keyboard"
 msgstr "Клавиатура"
 
 msgid "Last channel update: %s"
-msgstr "Соңгы каналны яңарту:% s"
+msgstr "Соңгы каналны яңарту:%s"
 
 msgid "License:"
 msgstr "Лицензия:"
@@ -265,7 +257,7 @@ msgid "M3U generation completed!"
 msgstr "M3U буыны тәмамланды!"
 
 msgid "M3U generation error: %s"
-msgstr "M3U буын хата:% s"
+msgstr "M3U буын хата:%s"
 
 msgid "Movie Services Reference"
 msgstr "Кино хезмәтләренә сылтама"
@@ -283,16 +275,16 @@ msgid "No channels found for '%(name)s'"
 msgstr "'%(name)s' өчен каналлар табылмады"
 
 msgid "No channels found for: %s"
-msgstr "Каналлар табылмады:% s"
+msgstr "Каналлар табылмады:%s"
 
 msgid "No channels found in search!!!"
 msgstr "Эзләүдә каналлар табылмады !!!"
 
 msgid "No valid channels for: %s"
-msgstr "% S өчен дөрес каналлар юк"
+msgstr "%s өчен дөрес каналлар юк"
 
 msgid "Now %s"
-msgstr "Хәзер% s"
+msgstr "Хәзер%s"
 
 msgid "Only one specific country"
 msgstr "Бер генә ил"
@@ -370,7 +362,7 @@ msgid "Saved in: %(path)s"
 msgstr "Сакланган: %(path)s"
 
 msgid "Saved in: %s"
-msgstr "Сакланган:% s"
+msgstr "Сакланган:%s"
 
 msgid "Schedule type:"
 msgstr "Расписание төре:"

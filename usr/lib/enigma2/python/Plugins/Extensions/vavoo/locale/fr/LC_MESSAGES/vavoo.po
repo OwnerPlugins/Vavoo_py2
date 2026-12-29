@@ -370,13 +370,13 @@ msgid "Remove ALL Vavoo bouquets?"
 msgstr "Supprimer TOUS les bouquets Vavoo ?"
 
 msgid "Restart"
-msgstr "Redémarrage"
+msgstr "Redémarrer"
 
 msgid "SELECT YOUR CHOICE"
 msgstr "SÉLECTIONNEZ VOTRE CHOIX"
 
 msgid "Save"
-msgstr "Sauvegarder"
+msgstr "Enregistrer"
 
 msgid "Saved in: %(path)s"
 msgstr "Enregistré dans : %(path)s"

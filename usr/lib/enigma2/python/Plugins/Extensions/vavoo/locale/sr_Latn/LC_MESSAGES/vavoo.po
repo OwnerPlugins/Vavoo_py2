@@ -1,22 +1,14 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:05+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Language sr-Latn\n"
-"Language: sr-Latn\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:05+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Language sr-Latn\nLanguage: sr-Latn\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "(%(count)d channels)"
-msgstr "(__ПИПХ_0__ канала)"
+msgstr "(%(count)d канала)"
 
 msgid "(%d channels)?"
-msgstr "(%д канала)?"
+msgstr "(%d канала)?"
 
 msgid "(%s files deleted)"
-msgstr "(%с датотека је избрисано)"
+msgstr "(%s датотека је избрисано)"
 
 msgid "- Auto token refresh every 9 minutes"
 msgstr "- Аутоматско освежавање токена сваких 9 минута"
@@ -79,7 +71,7 @@ msgid "Active or Disactive lan Ipv6."
 msgstr "Активан или неактиван лан Ипв6."
 
 msgid "All countries (%d)"
-msgstr "Све земље (%д)"
+msgstr "Све земље (%d)"
 
 msgid "At an interval hours or fixed time"
 msgstr "У интервалу од сати или у одређено време"
@@ -97,13 +89,13 @@ msgid "Bottom"
 msgstr "Дно"
 
 msgid "Bouquet '%(name)s' created successfully!"
-msgstr "Букет '__ПИПХ_0__' је успешно направљен!"
+msgstr "Букет '%(name)s' је успешно направљен!"
 
 msgid "Bouquet Position in List"
 msgstr "Положај букета на листи"
 
 msgid "Bouquet creation error: %s"
-msgstr "Грешка у креирању букета: %с"
+msgstr "Грешка у креирању букета: %s"
 
 msgid "Bouquets reorganized successfully!"
 msgstr "Букети су успешно реорганизовани!"
@@ -118,10 +110,10 @@ msgid "Case: {}"
 msgstr "Случај: {}"
 
 msgid "Changelog: {changelog}"
-msgstr "Дневник промена: __ЦСХ_0__"
+msgstr "Дневник промена: {changelog}"
 
 msgid "Channels: %d"
-msgstr "Канали: %д"
+msgstr "Канали: %d"
 
 msgid "Checking proxy..."
 msgstr "Провера проксија..."
@@ -157,10 +149,10 @@ msgid "Countries"
 msgstr "Земље"
 
 msgid "Countries: %(generated)d/%(total)d"
-msgstr "Земље: __ПИПХ_0__/__ПИПХ_1__"
+msgstr "Земље: %(generated)d/%(total)d"
 
 msgid "Country: %s"
-msgstr "Држава: %с"
+msgstr "Држава: %s"
 
 msgid "Credits:"
 msgstr "Заслуге:"
@@ -178,7 +170,7 @@ msgid "Do you want to install it now?"
 msgstr "Да ли желите да га инсталирате сада?"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Да ли желите да инсталирате ажурирање ( %с ) сада?"
+msgstr "Да ли желите да инсталирате ажурирање ( %s ) сада?"
 
 msgid "Eg: Arabic or other language."
 msgstr "Нпр: арапски или други језик."
@@ -193,7 +185,7 @@ msgid "Error starting channel"
 msgstr "Грешка при покретању канала"
 
 msgid "Error: %s"
-msgstr "Грешка: %с"
+msgstr "Грешка: %s"
 
 msgid "Exit"
 msgstr "Изађи"
@@ -208,7 +200,7 @@ msgid "Failed to refresh proxy:"
 msgstr "Освежавање проксија није успело:"
 
 msgid "Failed: %(failed)d"
-msgstr "Неуспешно: __ПИПХ_0__"
+msgstr "Неуспешно: %(failed)d"
 
 msgid "Force proxy refresh?"
 msgstr "Присилити освежавање проксија?"
@@ -223,13 +215,13 @@ msgid "Generate .m3u files (Ok for Exec)"
 msgstr "Генеришите .м3у датотеке (Ок за Екец)"
 
 msgid "Generate .m3u files and save to device %s."
-msgstr "Генеришите .м3у датотеке и сачувајте их на уређају %с."
+msgstr "Генеришите .м3у датотеке и сачувајте их на уређају %s."
 
 msgid "Generate .m3u files and save to device %s?"
-msgstr "Генерисати .м3у датотеке и сачувати их на уређају %с?"
+msgstr "Генерисати .м3у датотеке и сачувати их на уређају %s?"
 
 msgid "Generate .m3u files for ALL %d countries?"
-msgstr "Генерисати .м3у датотеке за СВЕ %д земље?"
+msgstr "Генерисати .м3у датотеке за СВЕ %d земље?"
 
 msgid "Hide/Show"
 msgstr "Сакриј/Прикажи"
@@ -244,7 +236,7 @@ msgid "Keyboard"
 msgstr "Тастатура"
 
 msgid "Last channel update: %s"
-msgstr "Последње ажурирање канала: %с"
+msgstr "Последње ажурирање канала: %s"
 
 msgid "License:"
 msgstr "Лиценца:"
@@ -265,13 +257,13 @@ msgid "M3U generation completed!"
 msgstr "М3У генерација завршена!"
 
 msgid "M3U generation error: %s"
-msgstr "Грешка генерисања М3У: %с"
+msgstr "Грешка генерисања М3У: %s"
 
 msgid "Movie Services Reference"
 msgstr "Референца за филмске услуге"
 
 msgid "New version {version} is available."
-msgstr "Доступна је нова верзија __ЦСХ_0__."
+msgstr "Доступна је нова верзија {version}."
 
 msgid "No Internet connection detected. Please check your network."
 msgstr "Није откривена интернет веза. Проверите своју мрежу."
@@ -280,19 +272,19 @@ msgid "No channels found"
 msgstr "Није пронађен ниједан канал"
 
 msgid "No channels found for '%(name)s'"
-msgstr "Није пронађен ниједан канал за „__ПИПХ_0__“"
+msgstr "Није пронађен ниједан канал за „%(name)s“"
 
 msgid "No channels found for: %s"
-msgstr "Није пронађен ниједан канал за: %с"
+msgstr "Није пронађен ниједан канал за: %s"
 
 msgid "No channels found in search!!!"
 msgstr "Ниједан канал није пронађен у претрази!!!"
 
 msgid "No valid channels for: %s"
-msgstr "Нема важећих канала за: %с"
+msgstr "Нема важећих канала за: %s"
 
 msgid "Now %s"
-msgstr "Сада %с"
+msgstr "Сада %s"
 
 msgid "Only one specific country"
 msgstr "Само једна одређена држава"
@@ -367,10 +359,10 @@ msgid "Save"
 msgstr "Сачувај"
 
 msgid "Saved in: %(path)s"
-msgstr "Сачувано у: __ПИПХ_0__"
+msgstr "Сачувано у: %(path)s"
 
 msgid "Saved in: %s"
-msgstr "Сачувано у: %с"
+msgstr "Сачувано у: %s"
 
 msgid "Schedule type:"
 msgstr "Тип распореда:"
@@ -433,7 +425,7 @@ msgid "Top"
 msgstr "Врх"
 
 msgid "Total channels: %(total_channels)d"
-msgstr "Укупно канала: __ПИПХ_0__"
+msgstr "Укупно канала: %(total_channels)d"
 
 msgid "UPPERCASE"
 msgstr "ВЕЛИКА СЛОВА"

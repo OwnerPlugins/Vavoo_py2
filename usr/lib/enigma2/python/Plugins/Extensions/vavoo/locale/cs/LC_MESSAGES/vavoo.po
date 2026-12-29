@@ -179,12 +179,7 @@ msgid "Do you want to export this bouquet?"
 msgstr "Chcete tuto kytici exportovat?"
 
 msgid "Do you want to install it now?"
-msgstr "Chcete jej nainstalovat nyní?"
-"Nová verze %s k dispozici\n"
-"\n"
-"Seznam změn: %s\n"
-"\n"
-"Chcete ji nyní nainstalovat?"
+msgstr ""
 
 msgid "Do you want to install update ( %s ) now?"
 msgstr "Chcete nyní nainstalovat aktualizaci ( %s )?"
@@ -286,7 +281,7 @@ msgid "No Internet connection detected. Please check your network."
 msgstr "Nebylo zjištěno připojení k internetu. Zkontrolujte prosím svou síť."
 
 msgid "No channels found"
-msgstr "Nenalezeny žádné kanály pro: {}"
+msgstr ""
 
 msgid "No channels found for '%(name)s'"
 msgstr "Pro '%(name)s' nebyly nalezeny žádné kanály"
@@ -470,9 +465,7 @@ msgid "Vavoo Stream Live Plugin"
 msgstr "Plugin pro živé streamování Vavoo"
 
 msgid "Vavoo bouquets removed successfully!"
-msgstr "Vavoo kytice úspěšně odstraněny!"
-"Vavoo kytice úspěšně odstraněny!\n"
-"(Smazáno %s souborů)"
+msgstr ""
 
 msgid "Version:"
 msgstr "Verze:"

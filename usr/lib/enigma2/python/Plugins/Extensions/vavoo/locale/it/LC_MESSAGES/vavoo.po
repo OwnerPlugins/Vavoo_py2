@@ -155,7 +155,7 @@ msgid "Congrats! You already have the latest version..."
 msgstr "Congratulazioni! Hai già l'ultima versione..."
 
 msgid "Console"
-msgstr "Consolle"
+msgstr "Console"
 
 msgid "Countries"
 msgstr "Paesi"
@@ -362,7 +362,7 @@ msgid "Remove ALL Vavoo bouquets?"
 msgstr "Rimuovere TUTTI i bouquet Vavoo?"
 
 msgid "Restart"
-msgstr "Riavviare"
+msgstr "Riavvia"
 
 msgid "SELECT YOUR CHOICE"
 msgstr "SELEZIONA LA TUA SCELTA"
