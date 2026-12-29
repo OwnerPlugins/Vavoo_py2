@@ -1,22 +1,14 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:05+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Turkmen\n"
-"Language: tk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:05+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Turkmen\nLanguage: tk\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "(%(count)d channels)"
 msgstr "(%(count)d kanallary)"
 
 msgid "(%d channels)?"
-msgstr "(% d kanallar)?"
+msgstr "(%d kanallar)?"
 
 msgid "(%s files deleted)"
-msgstr "(% s faýllar öçürildi)"
+msgstr "(%s faýllar öçürildi)"
 
 msgid "- Auto token refresh every 9 minutes"
 msgstr "- Awto token her 9 minutdan täzelenýär"
@@ -79,7 +71,7 @@ msgid "Active or Disactive lan Ipv6."
 msgstr "Işjeň ýa-da Disaktiw Ipv6."
 
 msgid "All countries (%d)"
-msgstr "Countrieshli ýurtlar (% d)"
+msgstr "Countrieshli ýurtlar (%d)"
 
 msgid "At an interval hours or fixed time"
 msgstr "Aralyk sagatlarda ýa-da kesgitlenen wagtda"
@@ -103,7 +95,7 @@ msgid "Bouquet Position in List"
 msgstr "Buket sanawy"
 
 msgid "Bouquet creation error: %s"
-msgstr "Buket döretmek ýalňyşlygy:% s"
+msgstr "Buket döretmek ýalňyşlygy:%s"
 
 msgid "Bouquets reorganized successfully!"
 msgstr "Buketler üstünlikli üýtgedildi!"
@@ -121,7 +113,7 @@ msgid "Changelog: {changelog}"
 msgstr "Çangelog: {changelog}"
 
 msgid "Channels: %d"
-msgstr "Kanallar:% d"
+msgstr "Kanallar:%d"
 
 msgid "Checking proxy..."
 msgstr "Proksi barlamak ..."
@@ -157,10 +149,10 @@ msgid "Countries"
 msgstr "Countriesurtlar"
 
 msgid "Countries: %(generated)d/%(total)d"
-msgstr "Countriesurtlar: __PYPH_0 __ / __ PYPH_1__"
+msgstr "Countriesurtlar: %(generated)d / %(total)d"
 
 msgid "Country: %s"
-msgstr ": Urt:% s"
+msgstr ": Urt:%s"
 
 msgid "Credits:"
 msgstr "Karzlar:"
@@ -178,7 +170,7 @@ msgid "Do you want to install it now?"
 msgstr "Indi gurmak isleýärsiňizmi?"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Indi täzelenme (% s) gurmak isleýärsiňizmi?"
+msgstr "Indi täzelenme (%s) gurmak isleýärsiňizmi?"
 
 msgid "Eg: Arabic or other language."
 msgstr "Mysal üçin: Arap ýa-da başga dil."
@@ -193,7 +185,7 @@ msgid "Error starting channel"
 msgstr "Kanaly başlamakda säwlik"
 
 msgid "Error: %s"
-msgstr "Roralňyşlyk:% s"
+msgstr "Roralňyşlyk:%s"
 
 msgid "Exit"
 msgstr "Çyk"
@@ -223,13 +215,13 @@ msgid "Generate .m3u files (Ok for Exec)"
 msgstr ".M3u faýllaryny dörediň (Exec üçin Ok)"
 
 msgid "Generate .m3u files and save to device %s."
-msgstr ".M3u faýllaryny dörediň we% s enjamyna ýazdyryň."
+msgstr ".M3u faýllaryny dörediň we%s enjamyna ýazdyryň."
 
 msgid "Generate .m3u files and save to device %s?"
-msgstr ".M3u faýllaryny dörediň we% s enjamyna ýazdyryň?"
+msgstr ".M3u faýllaryny dörediň we%s enjamyna ýazdyryň?"
 
 msgid "Generate .m3u files for ALL %d countries?"
-msgstr "ALhli% d ýurtlar üçin .m3u faýl dörediň?"
+msgstr "ALhli%d ýurtlar üçin .m3u faýl dörediň?"
 
 msgid "Hide/Show"
 msgstr "Gizlemek / görkezmek"
@@ -244,7 +236,7 @@ msgid "Keyboard"
 msgstr "Klawiatura"
 
 msgid "Last channel update: %s"
-msgstr "Kanalyň soňky täzelenişi:% s"
+msgstr "Kanalyň soňky täzelenişi:%s"
 
 msgid "License:"
 msgstr "Ygtyýarnama:"
@@ -265,7 +257,7 @@ msgid "M3U generation completed!"
 msgstr "M3U nesli tamamlandy!"
 
 msgid "M3U generation error: %s"
-msgstr "M3U öndürmek ýalňyşlygy:% s"
+msgstr "M3U öndürmek ýalňyşlygy:%s"
 
 msgid "Movie Services Reference"
 msgstr "Kino hyzmatlaryna salgylanma"
@@ -283,16 +275,16 @@ msgid "No channels found for '%(name)s'"
 msgstr "'%(name)s' üçin kanal tapylmady"
 
 msgid "No channels found for: %s"
-msgstr "Kanal tapylmady:% s"
+msgstr "Kanal tapylmady:%s"
 
 msgid "No channels found in search!!!"
 msgstr "Gözlegde kanal tapylmady !!!"
 
 msgid "No valid channels for: %s"
-msgstr "Dogry kanallar ýok:% s"
+msgstr "Dogry kanallar ýok:%s"
 
 msgid "Now %s"
-msgstr "Indi% s"
+msgstr "Indi%s"
 
 msgid "Only one specific country"
 msgstr "Diňe belli bir ýurt"
@@ -370,7 +362,7 @@ msgid "Saved in: %(path)s"
 msgstr "Saklanan: %(path)s"
 
 msgid "Saved in: %s"
-msgstr "Saklanan:% s"
+msgstr "Saklanan:%s"
 
 msgid "Schedule type:"
 msgstr "Iş meýilnamasynyň görnüşi:"

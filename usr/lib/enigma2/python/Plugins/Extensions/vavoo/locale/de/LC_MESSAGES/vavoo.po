@@ -117,7 +117,7 @@ msgid "Bouquets reorganized successfully!"
 msgstr "Blumensträuße erfolgreich neu organisiert!"
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "Cancel execution?"
 msgstr "Ausführung abbrechen?"
@@ -204,7 +204,7 @@ msgid "Error: %s"
 msgstr "Fehler: %s"
 
 msgid "Exit"
-msgstr "Ausgang"
+msgstr "Beenden"
 
 msgid "Export"
 msgstr ""

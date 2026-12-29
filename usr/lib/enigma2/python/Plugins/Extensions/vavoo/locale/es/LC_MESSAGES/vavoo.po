@@ -376,7 +376,7 @@ msgid "Remove ALL Vavoo bouquets?"
 msgstr "¿Eliminar TODOS los ramos de Vavoo?"
 
 msgid "Restart"
-msgstr "Reanudar"
+msgstr "Reiniciar"
 
 msgid "SELECT YOUR CHOICE"
 msgstr "SELECCIONAR OPCIONES"

@@ -1,22 +1,14 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:05+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Oriya <translation-team-or@lists.sourceforge.net>\n"
-"Language: or\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:05+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Oriya <translation-team-or@lists.sourceforge.net>\nLanguage: or\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "(%(count)d channels)"
 msgstr "(%(count)d ଚ୍ୟାନେଲଗୁଡିକ)"
 
 msgid "(%d channels)?"
-msgstr "(% d ଚ୍ୟାନେଲଗୁଡିକ)?"
+msgstr "(%d ଚ୍ୟାନେଲଗୁଡିକ)?"
 
 msgid "(%s files deleted)"
-msgstr "(% s ଫାଇଲଗୁଡିକ ବିଲୋପ ହୋଇଛି)"
+msgstr "(%s ଫାଇଲଗୁଡିକ ବିଲୋପ ହୋଇଛି)"
 
 msgid "- Auto token refresh every 9 minutes"
 msgstr "- ପ୍ରତି 9 ମିନିଟରେ ଅଟୋ ଟୋକନ୍ ସତେଜ |"
@@ -79,7 +71,7 @@ msgid "Active or Disactive lan Ipv6."
 msgstr "ସକ୍ରିୟ କିମ୍ବା ନିଷ୍କ୍ରିୟ ଲାନ୍ Ipv6 |"
 
 msgid "All countries (%d)"
-msgstr "ସମସ୍ତ ଦେଶ (% d)"
+msgstr "ସମସ୍ତ ଦେଶ (%d)"
 
 msgid "At an interval hours or fixed time"
 msgstr "ଏକ ବ୍ୟବଧାନ ଘଣ୍ଟା କିମ୍ବା ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟରେ |"
@@ -103,7 +95,7 @@ msgid "Bouquet Position in List"
 msgstr "ତାଲିକାରେ ପୁଷ୍ପ ଅବସ୍ଥାନ |"
 
 msgid "Bouquet creation error: %s"
-msgstr "ପୁଷ୍ପ ସୃଷ୍ଟି ତ୍ରୁଟି:% s"
+msgstr "ପୁଷ୍ପ ସୃଷ୍ଟି ତ୍ରୁଟି:%s"
 
 msgid "Bouquets reorganized successfully!"
 msgstr "ଫୁଲଗୁଡିକ ସଫଳତାର ସହିତ ପୁନ organ ସଂଗଠିତ ହେଲା!"
@@ -121,7 +113,7 @@ msgid "Changelog: {changelog}"
 msgstr "ଚେଞ୍ଜେଲଗ୍: {changelog}"
 
 msgid "Channels: %d"
-msgstr "ଚ୍ୟାନେଲଗୁଡିକ:% d"
+msgstr "ଚ୍ୟାନେଲଗୁଡିକ:%d"
 
 msgid "Checking proxy..."
 msgstr "ପ୍ରକ୍ସି ଯାଞ୍ଚ କରୁଛି ..."
@@ -157,10 +149,10 @@ msgid "Countries"
 msgstr "ଦେଶଗୁଡିକ |"
 
 msgid "Countries: %(generated)d/%(total)d"
-msgstr "ଦେଶଗୁଡିକ: __PYPH_0 __ / __ PYPH_1__"
+msgstr "ଦେଶଗୁଡିକ: %(generated)d / %(total)d"
 
 msgid "Country: %s"
-msgstr "ଦେଶ:% s"
+msgstr "ଦେଶ:%s"
 
 msgid "Credits:"
 msgstr "କ୍ରେଡିଟ୍:"
@@ -178,7 +170,7 @@ msgid "Do you want to install it now?"
 msgstr "ଆପଣ ବର୍ତ୍ତମାନ ଏହାକୁ ସଂସ୍ଥାପନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ଆପଣ ବର୍ତ୍ତମାନ ଅଦ୍ୟତନ (% s) ସଂସ୍ଥାପନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
+msgstr "ଆପଣ ବର୍ତ୍ତମାନ ଅଦ୍ୟତନ (%s) ସଂସ୍ଥାପନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
 
 msgid "Eg: Arabic or other language."
 msgstr "ଯଥା: ଆରବୀ କିମ୍ବା ଅନ୍ୟ ଭାଷା |"
@@ -193,7 +185,7 @@ msgid "Error starting channel"
 msgstr "ଚ୍ୟାନେଲ ଆରମ୍ଭ କରିବାରେ ତ୍ରୁଟି |"
 
 msgid "Error: %s"
-msgstr "ତ୍ରୁଟି:% s"
+msgstr "ତ୍ରୁଟି:%s"
 
 msgid "Exit"
 msgstr "ପ୍ରସ୍ଥାନ"
@@ -223,13 +215,13 @@ msgid "Generate .m3u files (Ok for Exec)"
 msgstr ".M3u ଫାଇଲଗୁଡିକ ସୃଷ୍ଟି କରନ୍ତୁ (Exec ପାଇଁ ଠିକ ଅଛି)"
 
 msgid "Generate .m3u files and save to device %s."
-msgstr ".M3u ଫାଇଲଗୁଡିକ ସୃଷ୍ଟି କରନ୍ତୁ ଏବଂ ଉପକରଣ% s କୁ ସେଭ୍ କରନ୍ତୁ |"
+msgstr ".M3u ଫାଇଲଗୁଡିକ ସୃଷ୍ଟି କରନ୍ତୁ ଏବଂ ଉପକରଣ%s କୁ ସେଭ୍ କରନ୍ତୁ |"
 
 msgid "Generate .m3u files and save to device %s?"
-msgstr ".M3u ଫାଇଲଗୁଡିକ ସୃଷ୍ଟି କରନ୍ତୁ ଏବଂ% s ଉପକରଣରେ ସଂରକ୍ଷଣ କରନ୍ତୁ?"
+msgstr ".M3u ଫାଇଲଗୁଡିକ ସୃଷ୍ଟି କରନ୍ତୁ ଏବଂ%s ଉପକରଣରେ ସଂରକ୍ଷଣ କରନ୍ତୁ?"
 
 msgid "Generate .m3u files for ALL %d countries?"
-msgstr "ସମସ୍ତ% d ଦେଶ ପାଇଁ .m3u ଫାଇଲ ସୃଷ୍ଟି କରନ୍ତୁ?"
+msgstr "ସମସ୍ତ%d ଦେଶ ପାଇଁ .m3u ଫାଇଲ ସୃଷ୍ଟି କରନ୍ତୁ?"
 
 msgid "Hide/Show"
 msgstr "ଲୁଚାନ୍ତୁ / ଦେଖାନ୍ତୁ |"
@@ -244,7 +236,7 @@ msgid "Keyboard"
 msgstr "କୀବୋର୍ଡ୍ |"
 
 msgid "Last channel update: %s"
-msgstr "ଶେଷ ଚ୍ୟାନେଲ ଅଦ୍ୟତନ:% s"
+msgstr "ଶେଷ ଚ୍ୟାନେଲ ଅଦ୍ୟତନ:%s"
 
 msgid "License:"
 msgstr "ଲାଇସେନ୍ସ:"
@@ -265,7 +257,7 @@ msgid "M3U generation completed!"
 msgstr "M3U ପି generation ଼ି ସମାପ୍ତ!"
 
 msgid "M3U generation error: %s"
-msgstr "M3U ଉତ୍ପାଦନ ତ୍ରୁଟି:% s"
+msgstr "M3U ଉତ୍ପାଦନ ତ୍ରୁଟି:%s"
 
 msgid "Movie Services Reference"
 msgstr "ଚଳଚ୍ଚିତ୍ର ସେବା ସନ୍ଦର୍ଭ"
@@ -283,16 +275,16 @@ msgid "No channels found for '%(name)s'"
 msgstr "'%(name)s' ପାଇଁ କ channels ଣସି ଚ୍ୟାନେଲ ମିଳିଲା ନାହିଁ |"
 
 msgid "No channels found for: %s"
-msgstr "କ% ଣସି ଚ୍ୟାନେଲ ମିଳିଲା ନାହିଁ:% s |"
+msgstr ""
 
 msgid "No channels found in search!!!"
 msgstr "ସନ୍ଧାନରେ କ channels ଣସି ଚ୍ୟାନେଲ ମିଳିଲା ନାହିଁ !!!"
 
 msgid "No valid channels for: %s"
-msgstr ":% S ପାଇଁ କ valid ଣସି ବ valid ଧ ଚ୍ୟାନେଲ ନାହିଁ |"
+msgstr ":%s ପାଇଁ କ valid ଣସି ବ valid ଧ ଚ୍ୟାନେଲ ନାହିଁ |"
 
 msgid "Now %s"
-msgstr "ବର୍ତ୍ତମାନ% s"
+msgstr "ବର୍ତ୍ତମାନ%s"
 
 msgid "Only one specific country"
 msgstr "କେବଳ ଗୋଟିଏ ନିର୍ଦ୍ଦିଷ୍ଟ ଦେଶ |"
@@ -370,7 +362,7 @@ msgid "Saved in: %(path)s"
 msgstr "ସଞ୍ଚୟ ହୋଇଛି: %(path)s"
 
 msgid "Saved in: %s"
-msgstr "ସେଭ୍ ହୋଇଛି:% s"
+msgstr "ସେଭ୍ ହୋଇଛି:%s"
 
 msgid "Schedule type:"
 msgstr "କାର୍ଯ୍ୟସୂଚୀ ପ୍ରକାର:"

@@ -1,22 +1,14 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-02-03 13:05+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Uighur\n"
-"Language: ug\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-02-03 13:05+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Uighur\nLanguage: ug\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "(%(count)d channels)"
 msgstr "(%(count)d قاناللىرى)"
 
 msgid "(%d channels)?"
-msgstr "(% d channels)?"
+msgstr "(%d channels)?"
 
 msgid "(%s files deleted)"
-msgstr "(% s ھۆججەتلەر ئۆچۈرۈلدى)"
+msgstr "(%s ھۆججەتلەر ئۆچۈرۈلدى)"
 
 msgid "- Auto token refresh every 9 minutes"
 msgstr "- ھەر 9 مىنۇتتا ئاپتوماتىك بەلگە يېڭىلاش"
@@ -79,7 +71,7 @@ msgid "Active or Disactive lan Ipv6."
 msgstr ""
 
 msgid "All countries (%d)"
-msgstr "بارلىق دۆلەتلەر (% d)"
+msgstr "بارلىق دۆلەتلەر (%d)"
 
 msgid "At an interval hours or fixed time"
 msgstr "ئارىلىقتا ياكى مۇقىم ۋاقىتتا"
@@ -103,7 +95,7 @@ msgid "Bouquet Position in List"
 msgstr "تىزىملىكتىكى گۈللۈك ئورنى"
 
 msgid "Bouquet creation error: %s"
-msgstr "گۈللۈك قۇرۇش خاتالىقى:% s"
+msgstr "گۈللۈك قۇرۇش خاتالىقى:%s"
 
 msgid "Bouquets reorganized successfully!"
 msgstr "گۈللەر مۇۋەپپەقىيەتلىك قايتا تەشكىللەندى!"
@@ -121,7 +113,7 @@ msgid "Changelog: {changelog}"
 msgstr ""
 
 msgid "Channels: %d"
-msgstr "قاناللار:% d"
+msgstr "قاناللار:%d"
 
 msgid "Checking proxy..."
 msgstr "ۋاكالەتچى تەكشۈرۈش ..."
@@ -157,10 +149,10 @@ msgid "Countries"
 msgstr "دۆلەتلەر"
 
 msgid "Countries: %(generated)d/%(total)d"
-msgstr "دۆلەتلەر: __PYPH_0 __ / __ PYPH_1__"
+msgstr "دۆلەتلەر: %(generated)d / %(total)d"
 
 msgid "Country: %s"
-msgstr "دۆلەت:% s"
+msgstr "دۆلەت:%s"
 
 msgid "Credits:"
 msgstr "ئىشەنچ دەرىجىسى:"
@@ -178,7 +170,7 @@ msgid "Do you want to install it now?"
 msgstr "ھازىر قاچىلىماقچىمۇ؟"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ھازىر يېڭىلاش (% s) نى قاچىلىماقچىمۇ؟"
+msgstr "ھازىر يېڭىلاش (%s) نى قاچىلىماقچىمۇ؟"
 
 msgid "Eg: Arabic or other language."
 msgstr "مەسىلەن: ئەرەب تىلى ياكى باشقا تىل."
@@ -193,7 +185,7 @@ msgid "Error starting channel"
 msgstr "باشلاش قانىلىدا خاتالىق"
 
 msgid "Error: %s"
-msgstr "خاتالىق:% s"
+msgstr "خاتالىق:%s"
 
 msgid "Exit"
 msgstr "چىقىش"
@@ -223,13 +215,13 @@ msgid "Generate .m3u files (Ok for Exec)"
 msgstr ".M3u ھۆججىتىنى ھاسىل قىلىڭ (Exec for Ok)"
 
 msgid "Generate .m3u files and save to device %s."
-msgstr ".M3u ھۆججىتىنى ھاسىل قىلىڭ ۋە% s ئۈسكۈنىگە ساقلاڭ."
+msgstr ".M3u ھۆججىتىنى ھاسىل قىلىڭ ۋە%s ئۈسكۈنىگە ساقلاڭ."
 
 msgid "Generate .m3u files and save to device %s?"
-msgstr ".M3u ھۆججىتىنى ھاسىل قىلىپ ،% s ئۈسكۈنىگە ساقلىۋېلىڭ؟"
+msgstr ".M3u ھۆججىتىنى ھاسىل قىلىپ ،%s ئۈسكۈنىگە ساقلىۋېلىڭ؟"
 
 msgid "Generate .m3u files for ALL %d countries?"
-msgstr "ALL% d دۆلەتلىرى ئۈچۈن .m3u ھۆججىتى ھاسىل قىلىڭ؟"
+msgstr "ALL%d دۆلەتلىرى ئۈچۈن .m3u ھۆججىتى ھاسىل قىلىڭ؟"
 
 msgid "Hide/Show"
 msgstr "يوشۇرۇش / كۆرسىتىش"
@@ -244,7 +236,7 @@ msgid "Keyboard"
 msgstr "كۇنۇپكا تاختىسى"
 
 msgid "Last channel update: %s"
-msgstr "ئاخىرقى قانالنىڭ يېڭىلىنىشى:% s"
+msgstr "ئاخىرقى قانالنىڭ يېڭىلىنىشى:%s"
 
 msgid "License:"
 msgstr "ئىجازەتنامە:"
@@ -265,7 +257,7 @@ msgid "M3U generation completed!"
 msgstr "M3U ئەۋلاد تاماملاندى!"
 
 msgid "M3U generation error: %s"
-msgstr "M3U ئەۋلاد خاتالىق:% s"
+msgstr "M3U ئەۋلاد خاتالىق:%s"
 
 msgid "Movie Services Reference"
 msgstr "كىنو مۇلازىمىتى پايدىلىنىش ماتېرىيالى"
@@ -283,16 +275,16 @@ msgid "No channels found for '%(name)s'"
 msgstr "'%(name)s' ئۈچۈن ھېچقانداق قانال تېپىلمىدى"
 
 msgid "No channels found for: %s"
-msgstr "ھېچقانداق قانال تېپىلمىدى:% s"
+msgstr "ھېچقانداق قانال تېپىلمىدى:%s"
 
 msgid "No channels found in search!!!"
 msgstr "ئىزدەشتە قانال تېپىلمىدى !!!"
 
 msgid "No valid channels for: %s"
-msgstr "ئۈنۈملۈك قانال يوق:% s"
+msgstr "ئۈنۈملۈك قانال يوق:%s"
 
 msgid "Now %s"
-msgstr "ھازىر% s"
+msgstr "ھازىر%s"
 
 msgid "Only one specific country"
 msgstr "پەقەت بىرلا ئالاھىدە دۆلەت"
@@ -370,7 +362,7 @@ msgid "Saved in: %(path)s"
 msgstr "ساقلانغان: %(path)s"
 
 msgid "Saved in: %s"
-msgstr "ساقلانغان:% s"
+msgstr "ساقلانغان:%s"
 
 msgid "Schedule type:"
 msgstr "ۋاقىت جەدۋىلى:"
